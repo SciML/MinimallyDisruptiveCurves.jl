@@ -709,11 +709,6 @@ end
 
 
 function Base.show(io::IO, ::MIME"text/plain", curve::MDCSolution)
-    if isnothing(curve.spec)
-        print(io, "Empty MDCSolution (uninitialized).")
-        return
-    end
-
     sys = curve.spec
     N_params = length(sys.θ₀)
 

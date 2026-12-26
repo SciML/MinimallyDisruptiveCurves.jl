@@ -28,8 +28,6 @@
     dummy_forward = MinimallyDisruptiveCurves.forward(chain, sampled_states[1][1:N_params])
     out_dim = raw ? length(dummy_forward) : N_params
 
-    Y = Matrix{Float64}(undef, length(t_grid), out_dim)
-
     # Pre-allocate a single tuple of buffers for the chain
     fwd_buffers = MinimallyDisruptiveCurves.generate_fwd_caches(chain, sampled_states[1][1:N_params])
     Y = Matrix{Float64}(undef, length(t_grid), out_dim)

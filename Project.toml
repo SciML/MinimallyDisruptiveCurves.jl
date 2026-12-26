@@ -26,7 +26,6 @@ MDCPlotsExt = ["Measures", "Plots"]
 [compat]
 AllocCheck = "0.2"
 BenchmarkTools = "1"
-CPUSummary = "0.2"
 DifferentiationInterface = "0.7.18"
 SymbolicIndexingInterface = "0.3.48"
 DiffEqCallbacks = "4.18"
@@ -54,7 +53,6 @@ projects = ["docs"]
 [extras]
 AllocCheck = "9b6a8646-10ed-4001-bbdc-1d2f46dfbb1a"
 BenchmarkTools = "6e4b80f9-dd63-53aa-95a3-0cdb28fa8baf"
-CPUSummary = "2a0fbf3d-bb9c-48f3-b0a9-814d99fd7ab9"
 DiffEqCallbacks = "459566f4-90b8-5000-8ac3-15dfb0a30def"
 ExplicitImports = "7d51a73a-1435-4ff3-83d9-f097790105c7"
 ForwardDiff = "f6369f11-7733-5829-9624-2563aa707210"

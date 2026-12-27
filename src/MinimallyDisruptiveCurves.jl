@@ -2,12 +2,11 @@ module MinimallyDisruptiveCurves
 
 using RecipesBase: RecipesBase, @recipe
 using LinearAlgebra: LinearAlgebra, dot, norm, eigen, mul!, normalize!
-using OrdinaryDiffEq: DiscreteCallback, ODEProblem, Tsit5
-import OrdinaryDiffEq: solve
+using OrdinaryDiffEqTsit5: Tsit5
 
 # 2. Grab the specific callback utilities from their native packages
 using DiffEqCallbacks: PresetTimeCallback
-using SciMLBase: terminate!
+using SciMLBase: DiscreteCallback, ODEProblem, solve, terminate!
 using SciMLPublic: @public
 
 include("transforms.jl")
